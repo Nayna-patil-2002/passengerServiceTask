@@ -1,0 +1,15 @@
+
+<app-passengercount [totalpassCount]="passengerArr.length" [checkInCount]="checkInCount" ></app-passengercount>
+
+
+<div class="row">
+   <div class="col-6">
+    <ul class="list-group" *ngFor="let pass of passengerArr">
+    <li class="list-group-item">{{pass.fullName}}</li>
+   </ul>
+   </div>
+
+</div>
+
+<app-passengercard [passObj]="pass" *ngFor="let pass of passengerArr" (emitremoveFlag)="getRemove($event)"></app-passengercard>
+

@@ -1,0 +1,28 @@
+
+<div class="row mt-5">
+    <div class="col-6 ">
+        <div class="card">
+            <div class="card-header">
+                 <div class="form-group">
+            <input type="text" #fn [disabled]="!isIneditMode" [value]="passObj.fullName" class="form-control">
+        
+         </div>
+            </div>
+         <div class="card-body">
+        
+         <p>CheckIn:{{passObj.checkedIn?'Yes':'No'}}</p>
+        <p> CheckinDate:{{ passObj.checkInDate | date}}</p>
+        <p>Children:{{passObj.children? passObj.children.length:0}}</p>
+    </div>
+    <div class="card-footer">
+        <button class="btn btn-sm btn-primary mr-2" *ngIf="!isIneditMode" (click)="isIneditMode=true">Edit</button>
+        <button class="btn btn-sm btn-primary mr-2" *ngIf="isIneditMode" (click)="isIneditMode=false; onUpdate(fn)" >Done</button>
+        <button class="btn btn-sm btn-danger" (click)="onRemove(passObj)">Remove</button>
+    </div>
+     </div>
+    </div>
+</div>
+
+ 
+
+
