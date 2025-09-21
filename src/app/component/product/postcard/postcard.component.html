@@ -1,0 +1,30 @@
+
+
+<mat-card class="mb-4">
+    <mat-card-title>
+        <strong>{{postObj.productName}}</strong>
+    </mat-card-title>
+    <mat-card-content>
+       
+            <div class="row">
+                <div class="col-8">
+                    <!-- <p>{{postObj.productDetails}}</p> -->
+                  <p>{{postObj.pStatus}}</p> 
+                  <p>{{postObj. productDetails}}</p> 
+                  <p>{{postObj.canReturn}}</p>
+                  <p>{{postObj.price | currency:"INR"}}</p>
+
+                </div>
+                <div class="col-4">
+                    <img [src]="postObj.image" alt="Product image">
+                </div>
+            </div>
+       
+    </mat-card-content>
+    <mat-card-actions>
+        <button mat-raised-button color="primary" class="mr-2">
+         Edit
+        </button>
+        <button mat-raised-button color="warn" (click)="onRemove(postObj.pId)"> Remove</button>
+    </mat-card-actions>
+</mat-card>

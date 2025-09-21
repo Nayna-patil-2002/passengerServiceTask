@@ -8,6 +8,10 @@ import { PassengercountComponent } from './component/passengercount/passengercou
 import { PassengercardComponent } from './component/passengercard/passengercard.component';
 import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
 import { MaterialModule } from './material.module/material/material.module';
+import { PostFormComponent } from './component/product/post-form/post-form.component';
+import { PostcardComponent } from './component/product/postcard/postcard.component';
+import { PostdashboardComponent } from './component/product/postdashboard/postdashboard.component';
+import { ReactiveFormsModule } from '@angular/forms';
 
 @NgModule({
   declarations: [
@@ -15,12 +19,16 @@ import { MaterialModule } from './material.module/material/material.module';
     PassengerdashboardComponent,
     
     PassengercountComponent,
-         PassengercardComponent
+         PassengercardComponent,
+         PostFormComponent,
+         PostcardComponent,
+         PostdashboardComponent
   ],
   imports: [
     BrowserModule,
     BrowserAnimationsModule,
-    MaterialModule
+    MaterialModule,
+    ReactiveFormsModule
   ],
   providers: [],
   bootstrap: [AppComponent]

@@ -1,0 +1,39 @@
+
+
+<form [formGroup]="productForm" (ngSubmit)="productAdd()">
+   <mat-form-field appearance="fill">
+    <mat-label>Product Name </mat-label>
+    <input matInput formControlName="productName">
+  </mat-form-field>
+  <mat-form-field appearance="fill">
+    <mat-label>Product Details</mat-label>
+    <input matInput formControlName="productDetails">
+  </mat-form-field>
+  <mat-form-field appearance="fill">
+  <mat-label>CanReturn</mat-label>
+    <mat-select>
+       <mat-option value="true">True</mat-option>
+      <mat-option value="False">False</mat-option>
+     
+    </mat-select>
+  </mat-form-field>
+  <mat-form-field appearance="fill">
+  <mat-label>Progress</mat-label>
+    <mat-select>
+       <mat-option value="In-progress">In-progress</mat-option>
+      <mat-option value="Dispatch">Dispatch</mat-option>
+     <mat-option value="Delivered">Delivered</mat-option>
+    </mat-select>
+  </mat-form-field>
+  <mat-form-field appearance="fill">
+    <mat-label>Price</mat-label>
+    <input matInput formControlName="price">
+  </mat-form-field>
+   <mat-form-field appearance="fill">
+    <mat-label>Image</mat-label>
+    <input matInput formControlName="image" >  
+  </mat-form-field>
+ 
+ <button mat-raised-button color="primary">Add product</button>
+</form>
+   
